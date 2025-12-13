@@ -25,7 +25,7 @@ export default function App() {
     { src: "/photos/sunsets.JPG", caption: "and sunset watching with you 🌅" },
     { src: "/photos/sweettreats.JPG", caption: "more yummy sweet treats pls 🍬" },
     { src: "/photos/raves.jpeg", caption: "MORE RAVES. (for u my abb) 🍵" },
-    { src: "/photos/raveling.JPG", caption: "and to so much more exploring! 🌉" }
+    { src: "/photos/traveling.JPG", caption: "and to so much more exploring! 🌉" }
   ]);
 
   function handleCapture(photo) {
