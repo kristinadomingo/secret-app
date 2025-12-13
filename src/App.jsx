@@ -8,24 +8,24 @@ export default function App() {
   const [screen, setScreen] = useState("booth");
   const [pendingPhoto, setPendingPhoto] = useState(null);
   const [photos, setPhotos] = useState([
-    { src: "/photos/holidays.JPG", caption: "heres to more holidays together 🎄" },
-    { src: "/photos/littledances.JPG", caption: "little dances together 🕺" },
-    { src: "/photos/ski.JPG", caption: "MORE SKIING TOGETHER ⛷️" },
+    { src: "photos/holidays.JPG", caption: "heres to more holidays together 🎄" },
+    { src: "photos/littledances.JPG", caption: "little dances together 🕺" },
+    { src: "photos/ski.JPG", caption: "MORE SKIING TOGETHER ⛷️" },
    
-    { src: "/photos/picnic.JPG", caption: "picnics!! 🧺" },
-    { src: "/photos/festivals.JPG", caption: "love doing festivals with you 🎡" },
-    { src: "/photos/cooking.JPG", caption: "NEED TO COOK MORE TOGETHER 👩‍🍳👨‍🍳" },
-    { src: "/photos/halloween.JPG", caption: "to more dressing up together 🎃" },
+    { src: "photos/picnic.JPG", caption: "picnics!! 🧺" },
+    { src: "photos/festivals.JPG", caption: "love doing festivals with you 🎡" },
+    { src: "photos/cooking.JPG", caption: "NEED TO COOK MORE TOGETHER 👩‍🍳👨‍🍳" },
+    { src: "photos/halloween.JPG", caption: "to more dressing up together 🎃" },
     
-    { src: "/photos/museums.JPG", caption: "more frolicking through museums with you 🎨" },
-    { src: "/photos/walks.JPG", caption: "more late night walks together 🌃" },
-    { src: "/photos/strong.JPG", caption: "ME BEING STRONG!!! 💪" },
-    { src: "/photos/valentiesmeal.JPG", caption: "more yummy meals 😋" },
+    { src: "photos/museums.JPG", caption: "more frolicking through museums with you 🎨" },
+    { src: "photos/walks.JPG", caption: "more late night walks together 🌃" },
+    { src: "photos/strong.JPG", caption: "ME BEING STRONG!!! 💪" },
+    { src: "photos/valentiesmeal.JPG", caption: "more yummy meals 😋" },
     
-    { src: "/photos/sunsets.JPG", caption: "and sunset watching with you 🌅" },
-    { src: "/photos/sweettreats.JPG", caption: "more yummy sweet treats pls 🍬" },
-    { src: "/photos/raves.jpeg", caption: "MORE RAVES. (for u my abb) 🍵" },
-    { src: "/photos/raveling.JPG", caption: "and to so much more exploring! 🌉" }
+    { src: "photos/sunsets.JPG", caption: "and sunset watching with you 🌅" },
+    { src: "photos/sweettreats.JPG", caption: "more yummy sweet treats pls 🍬" },
+    { src: "photos/raves.jpeg", caption: "MORE RAVES. (for u my abb) 🍵" },
+    { src: "photos/raveling.JPG", caption: "and to so much more exploring! 🌉" }
   ]);
 
   function handleCapture(photo) {
