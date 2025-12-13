@@ -7,6 +7,7 @@ import PlaylistPage from "./components/playlistpage";
 export default function App() {
   const [screen, setScreen] = useState("booth");
   const [pendingPhoto, setPendingPhoto] = useState(null);
+  // photos
   const [photos, setPhotos] = useState([
     { src: "photos/holidays.JPG", caption: "heres to more holidays together 🎄" },
     { src: "photos/littledances.JPG", caption: "little dances together 🕺" },
