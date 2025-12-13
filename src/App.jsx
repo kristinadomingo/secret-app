@@ -1,7 +1,7 @@
 import { useState } from "react";
-import PhotoBooth from "./components/PhotoBooth";
-import PhotoAlbum from "./components/PhotoAlbum";
-import SpotifyPlayer from "./components/SpotifyPlayer";
+import PhotoBooth from "./components/photobooth";
+import PhotoAlbum from "./components/photoalbum";
+import SpotifyPlayer from "./components/spotifyplayer";
 import PlaylistPage from "./components/playlistpage";
 
 export default function App() {
